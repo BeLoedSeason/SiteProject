@@ -1,0 +1,16 @@
+{
+  "name": "SiteProject community sources",
+  "apiVersion": 2,
+  "sources": [
+    {
+      "key": "omegascans",
+      "name": "OmegaScans",
+      "version": "0.1.0",
+      "minAppVersion": "0.14.0",
+      "description": "Browse and read publicly available OmegaScans comics and manhwa",
+      "file": "omegascans.js",
+      "sha256": "eb9348434a4a2ce6be617c5cc1cb7c193e6e18ba7a43188860f9f1f252c92fef",
+      "apiVersion": 2
+    }
+  ]
+}
